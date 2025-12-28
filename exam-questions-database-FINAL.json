@@ -1,0 +1,931 @@
+{
+  "metadata": {
+    "version": "2.0",
+    "lastUpdated": "2025-12-28",
+    "totalQuestions": 80,
+    "source": "AI-900 Microsoft Azure AI Fundamentals Exam Preparation v11.0",
+    "description": "Comprehensive question bank for AI-900 exam with multi-level indexing",
+    "coverageByTopic": {
+      "AI Workloads & Responsible AI": 15,
+      "Machine Learning Fundamentals": 35,
+      "Computer Vision": 20,
+      "Natural Language Processing": 10
+    }
+  },
+  "topics": [
+    {
+      "name": "AI Workloads & Responsible AI",
+      "examWeight": "15-20%",
+      "days": [1],
+      "subtopics": ["AI Workload Types", "Responsible AI Principles", "FRIPAT"]
+    },
+    {
+      "name": "Machine Learning Fundamentals",
+      "examWeight": "15-20%",
+      "days": [2, 3],
+      "subtopics": ["Features vs Labels", "Data Splitting", "Regression", "Classification", "Clustering", "AutoML", "Model Explainability"]
+    },
+    {
+      "name": "Computer Vision",
+      "examWeight": "15-20%",
+      "days": [4],
+      "subtopics": ["Image Classification", "Object Detection", "OCR", "Face Detection", "Face Recognition", "Custom Vision", "Form Recognizer"]
+    },
+    {
+      "name": "Natural Language Processing",
+      "examWeight": "15-20%",
+      "days": [5],
+      "subtopics": ["Sentiment Analysis", "Key Phrase Extraction", "Entity Recognition", "Language Detection", "Translation", "Speech Services"]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q001",
+      "number": 1,
+      "day": 1,
+      "topic": "AI Workloads",
+      "subtopic": "Business Benefits",
+      "difficulty": "easy",
+      "examFrequency": "high",
+      "text": "A company employs a team of customer service agents to provide telephone and email support to customers. The company develops a webchat bot to provide automated answers to common customer queries. Which business benefit should the company expect as a result of creating the webchat bot solution?",
+      "options": {
+        "A": "Increased sales",
+        "B": "A reduced workload for the customer service agents",
+        "C": "Improved product reliability"
+      },
+      "answer": "B",
+      "explanation": "Webchat bots automate responses to common queries, reducing the number of routine questions that human agents need to handle. This directly reduces the workload for customer service agents, allowing them to focus on more complex issues.",
+      "tags": ["webchat", "automation", "business-benefits", "conversational-ai"]
+    },
+    {
+      "id": "q002",
+      "number": 2,
+      "day": 2,
+      "topic": "Machine Learning",
+      "subtopic": "Data Splitting",
+      "difficulty": "medium",
+      "examFrequency": "very-high",
+      "text": "For a machine learning progress, how should you split data for training and evaluation?",
+      "options": {
+        "A": "Use features for training and labels for evaluation",
+        "B": "Randomly split the data into rows for training and rows for evaluation",
+        "C": "Use labels for training and features for evaluation",
+        "D": "Randomly split the data into columns for training and columns for evaluation"
+      },
+      "answer": "B",
+      "explanation": "The Split Data module is particularly useful when you need to separate data into training and testing sets. Use the Split Rows option if you want to divide the data into two parts. You can specify the percentage of data to put in each split, but by default, the data is divided 50-50. You can also randomize the selection of rows in each group, and use stratified sampling.",
+      "reference": "https://docs.microsoft.com/en-us/azure/machine-learning/studio-module-reference/split-data",
+      "tags": ["data-splitting", "training", "evaluation", "rows", "validation"]
+    },
+    {
+      "id": "q003",
+      "number": 3,
+      "day": 2,
+      "topic": "Machine Learning",
+      "subtopic": "Confusion Matrix",
+      "difficulty": "hard",
+      "examFrequency": "very-high",
+      "text": "You are developing a model to predict events by using classification. You have a confusion matrix for the model scored on test data. The confusion matrix shows: TP=11, FN=1033. What are the True Positives and False Negatives?",
+      "options": {
+        "A": "True Positives: 11, False Negatives: 1,033"
+      },
+      "answer": "A",
+      "explanation": "TP = True Positive. The class labels in the training set can take on only two possible values, which we usually refer to as positive or negative. The positive and negative instances that a classifier predicts correctly are called true positives (TP) and true negatives (TN), respectively. Similarly, the incorrectly classified instances are called false positives (FP) and false negatives (FN).",
+      "reference": "https://docs.microsoft.com/en-us/azure/machine-learning/studio/evaluate-model-performance",
+      "tags": ["confusion-matrix", "true-positive", "false-negative", "classification", "evaluation"]
+    },
+    {
+      "id": "q004",
+      "number": 4,
+      "day": 3,
+      "topic": "Machine Learning",
+      "subtopic": "Model Explainability",
+      "difficulty": "medium",
+      "examFrequency": "very-high",
+      "text": "You build a machine learning model by using the automated machine learning user interface (UI). You need to ensure that the model meets the Microsoft transparency principle for responsible AI. What should you do?",
+      "options": {
+        "A": "Set Validation type to Auto",
+        "B": "Enable Explain best model",
+        "C": "Set Primary metric to accuracy",
+        "D": "Set Max concurrent iterations to 0"
+      },
+      "answer": "B",
+      "explanation": "Model Explainability is critical for transparency. Most businesses run on trust and being able to open the ML 'black box' helps build transparency and trust. In heavily regulated industries like healthcare and banking, it is critical to comply with regulations and best practices. With model explainability, you enable feature importance analysis as part of automated ML runs.",
+      "reference": "https://azure.microsoft.com/en-us/blog/new-automated-machine-learning-capabilities-in-azure-machine-learning-service/",
+      "tags": ["automl", "explainability", "transparency", "responsible-ai", "feature-importance"]
+    },
+    {
+      "id": "q008",
+      "number": 8,
+      "day": 1,
+      "topic": "Responsible AI",
+      "subtopic": "Inclusiveness",
+      "difficulty": "easy",
+      "examFrequency": "very-high",
+      "text": "You are designing an AI system that empowers everyone, including people who have hearing, visual, and other impairments. This is an example of which Microsoft guiding principle for responsible AI?",
+      "options": {
+        "A": "Fairness",
+        "B": "Inclusiveness",
+        "C": "Reliability and safety",
+        "D": "Accountability"
+      },
+      "answer": "B",
+      "explanation": "Inclusiveness: At Microsoft, we firmly believe everyone should benefit from intelligent technology, meaning it must incorporate and address a broad range of human needs and experiences. For the 1 billion people with disabilities around the world, AI technologies can be a game-changer.",
+      "reference": "https://docs.microsoft.com/en-us/learn/modules/responsible-ai-principles/4-guiding-principles",
+      "tags": ["inclusiveness", "accessibility", "disabilities", "FRIPAT", "responsible-ai"]
+    },
+    {
+      "id": "q017",
+      "number": 17,
+      "day": 4,
+      "topic": "Computer Vision",
+      "subtopic": "Face Detection",
+      "difficulty": "medium",
+      "examFrequency": "high",
+      "text": "You run a charity event that involves posting photos of people wearing sunglasses on Twitter. You need to ensure that you only retweet photos that meet the following requirements: Include one or more faces. Contain at least one person wearing sunglasses. What should you use to analyze the images?",
+      "options": {
+        "A": "The Verify operation in the Face service",
+        "B": "The Detect operation in the Face service",
+        "C": "The Describe Image operation in the Computer Vision service",
+        "D": "The Analyze Image operation in the Computer Vision service"
+      },
+      "answer": "B",
+      "explanation": "The Detect operation in the Face service is designed to detect human faces in images and return face attributes, including accessories like glasses/sunglasses. This is perfect for identifying whether people in photos are wearing sunglasses.",
+      "reference": "https://docs.microsoft.com/en-us/azure/cognitive-services/face/overview",
+      "tags": ["face-detection", "accessories", "sunglasses", "azure-face", "attributes"]
+    },
+    {
+      "id": "q018",
+      "number": 18,
+      "day": 1,
+      "topic": "Responsible AI",
+      "subtopic": "Transparency",
+      "difficulty": "medium",
+      "examFrequency": "very-high",
+      "text": "When you design an AI system to assess whether loans should be approved, the factors used to make the decision should be explainable. This is an example of which Microsoft guiding principle for responsible AI?",
+      "options": {
+        "A": "Transparency",
+        "B": "Inclusiveness",
+        "C": "Fairness",
+        "D": "Privacy and security"
+      },
+      "answer": "A",
+      "explanation": "Achieving transparency helps the team to understand the data and algorithms used to train the model, what transformation logic was applied to the data, the final model generated, and its associated assets. This information offers insights about how the model was created, which allows it to be reproduced in a transparent way.",
+      "reference": "https://docs.microsoft.com/en-us/azure/cloud-adoption-framework/innovate/best-practices/trusted-ai",
+      "tags": ["transparency", "explainability", "loan-approval", "responsible-ai"]
+    },
+    {
+      "id": "q027",
+      "number": 27,
+      "day": 3,
+      "topic": "Machine Learning",
+      "subtopic": "Evaluation Metrics",
+      "difficulty": "easy",
+      "examFrequency": "high",
+      "text": "During the process of Machine Learning, when should you review evaluation metrics?",
+      "options": {
+        "A": "Before you train a model",
+        "B": "After you clean the data",
+        "C": "Before you choose the type of model",
+        "D": "After you test a model on the validation data"
+      },
+      "answer": "D",
+      "explanation": "Evaluation metrics should be reviewed after you test a model on the validation data. This is when you assess how well your trained model performs on data it hasn't seen before.",
+      "tags": ["evaluation-metrics", "validation", "testing", "model-performance"]
+    },
+    {
+      "id": "q031",
+      "number": 31,
+      "day": 6,
+      "topic": "Machine Learning",
+      "subtopic": "Anomaly Detection",
+      "difficulty": "medium",
+      "examFrequency": "high",
+      "text": "Which machine learning technique can be used for anomaly detection?",
+      "options": {
+        "A": "A machine learning technique that classifies objects based on user supplied images",
+        "B": "A machine learning technique that understands written and spoken language",
+        "C": "A machine learning technique that classifies images based on their contents",
+        "D": "A machine learning technique that analyzes data over time and identifies unusual changes"
+      },
+      "answer": "D",
+      "explanation": "Anomaly Detector ingests time-series data of all types and selects the best anomaly detection algorithm for your data to ensure high accuracy. Detect spikes, dips, deviations from cyclic patterns, and trend changes.",
+      "reference": "https://azure.microsoft.com/en-us/products/cognitive-services/anomaly-detector",
+      "tags": ["anomaly-detection", "time-series", "unusual-changes", "spikes"]
+    },
+    {
+      "id": "q032",
+      "number": 32,
+      "day": 7,
+      "topic": "Responsible AI",
+      "subtopic": "Fairness",
+      "difficulty": "easy",
+      "examFrequency": "very-high",
+      "text": "You have an AI-based loan approval system. During testing, you discover that the system has a gender bias. Which responsible AI principle does this violate?",
+      "options": {
+        "A": "Accountability",
+        "B": "Reliability and safety",
+        "C": "Transparency",
+        "D": "Fairness"
+      },
+      "answer": "D",
+      "explanation": "Fairness - AI systems should treat all people fairly. Key checks and balances need to make sure that the system's decisions don't discriminate or run a gender, race, sexual orientation, or religion bias toward a group or individual.",
+      "tags": ["fairness", "bias", "gender-bias", "loan-approval", "responsible-ai"]
+    },
+    {
+      "id": "q036",
+      "number": 36,
+      "day": 2,
+      "topic": "Machine Learning",
+      "subtopic": "Regression",
+      "difficulty": "easy",
+      "examFrequency": "very-high",
+      "text": "Which type of machine learning should you use to predict the number of gift cards that will be sold next month?",
+      "options": {
+        "A": "Classification",
+        "B": "Regression",
+        "C": "Clustering"
+      },
+      "answer": "B",
+      "explanation": "In the most basic sense, regression refers to prediction of a numeric target. Since we're predicting a number (quantity of gift cards), this is a regression task.",
+      "reference": "https://docs.microsoft.com/en-us/azure/machine-learning/studio-module-reference/linear-regression",
+      "tags": ["regression", "numeric-prediction", "forecasting", "sales"]
+    },
+    {
+      "id": "q037",
+      "number": 37,
+      "day": 2,
+      "topic": "Machine Learning",
+      "subtopic": "Features vs Labels",
+      "difficulty": "medium",
+      "examFrequency": "very-high",
+      "text": "You have a dataset that contains information about taxi journeys. You need to train a model to predict the fare of a taxi journey. What should you use as a feature?",
+      "options": {
+        "A": "The number of taxi journeys in the dataset",
+        "B": "The trip distance of individual taxi journeys",
+        "C": "The fare of individual taxi journeys",
+        "D": "The trip ID of individual taxi journeys"
+      },
+      "answer": "B",
+      "explanation": "The label is the column you want to predict (fare amount). The identified Features are the inputs you give the model to predict the Label. Trip distance is a feature that would help predict the fare.",
+      "reference": "https://docs.microsoft.com/en-us/dotnet/machine-learning/tutorials/predict-prices",
+      "tags": ["features", "labels", "taxi-fare", "prediction", "trip-distance"]
+    },
+    {
+      "id": "q042",
+      "number": 42,
+      "day": 4,
+      "topic": "Computer Vision",
+      "subtopic": "Form Recognizer",
+      "difficulty": "easy",
+      "examFrequency": "very-high",
+      "text": "Which service should you use to extract text, key/value pairs, and table data automatically from scanned documents?",
+      "options": {
+        "A": "Form Recognizer",
+        "B": "Text Analytics",
+        "C": "Language Understanding",
+        "D": "Custom Vision"
+      },
+      "answer": "A",
+      "explanation": "Form Recognizer (now Azure AI Document Intelligence) applies advanced machine learning to accurately extract text, key/value pairs, and tables from documents.",
+      "reference": "https://azure.microsoft.com/en-us/services/cognitive-services/form-recognizer/",
+      "tags": ["form-recognizer", "document-intelligence", "ocr", "key-value-pairs", "tables"]
+    },
+    {
+      "id": "q051",
+      "number": 51,
+      "day": 4,
+      "topic": "Computer Vision",
+      "subtopic": "Image Classification",
+      "difficulty": "medium",
+      "examFrequency": "high",
+      "text": "A medical research project uses a large anonymized dataset of brain scan images that are categorized into predefined brain haemorrhage types. You need to use machine learning to support early detection of the different brain haemorrhage types in the images. This is an example of which type of machine learning?",
+      "options": {
+        "A": "Clustering",
+        "B": "Regression",
+        "C": "Classification"
+      },
+      "answer": "C",
+      "explanation": "This is a classification problem because you are categorizing images into predefined categories (different types of brain haemorrhage).",
+      "reference": "https://docs.microsoft.com/en-us/learn/modules/create-classification-model-azure-machine-learning-designer/introduction",
+      "tags": ["classification", "image-classification", "medical", "brain-scan", "categories"]
+    },
+    {
+      "id": "q052",
+      "number": 52,
+      "day": 2,
+      "topic": "Machine Learning",
+      "subtopic": "Data Splitting",
+      "difficulty": "medium",
+      "examFrequency": "high",
+      "text": "When training a model, why should you randomly split the rows into separate subsets?",
+      "options": {
+        "A": "To train the model twice to attain better accuracy",
+        "B": "To train multiple models simultaneously to attain better performance",
+        "C": "To test the model by using data that was not used to train the model"
+      },
+      "answer": "C",
+      "explanation": "You split data to test the model on data it hasn't seen before, which provides an unbiased evaluation of the model's performance.",
+      "tags": ["data-splitting", "validation", "testing", "training"]
+    },
+    {
+      "id": "q055",
+      "number": 55,
+      "day": 4,
+      "topic": "Computer Vision",
+      "subtopic": "Custom Vision",
+      "difficulty": "easy",
+      "examFrequency": "high",
+      "text": "You are building a tool that will process images from retail stores and identify the products of competitors. The solution will use a custom model. Which Azure Cognitive Services service should you use?",
+      "options": {
+        "A": "Custom Vision",
+        "B": "Form Recognizer",
+        "C": "Face",
+        "D": "Computer Vision"
+      },
+      "answer": "A",
+      "explanation": "Custom Vision allows you to train custom image classification and object detection models for your specific use case.",
+      "reference": "https://docs.microsoft.com/en-us/azure/cognitive-services/custom-vision-service/overview",
+      "tags": ["custom-vision", "image-classification", "custom-model", "retail"]
+    },
+    {
+      "id": "q061",
+      "number": 61,
+      "day": 2,
+      "topic": "Machine Learning",
+      "subtopic": "Clustering",
+      "difficulty": "easy",
+      "examFrequency": "very-high",
+      "text": "Which type of machine learning should you use to identify groups of people who have similar purchasing habits?",
+      "options": {
+        "A": "Classification",
+        "B": "Regression",
+        "C": "Clustering"
+      },
+      "answer": "C",
+      "explanation": "Clustering is a machine learning task that is used to group instances of data into clusters that contain similar characteristics. This is perfect for identifying groups with similar purchasing habits.",
+      "reference": "https://docs.microsoft.com/en-us/dotnet/machine-learning/resources/tasks",
+      "tags": ["clustering", "grouping", "customer-segmentation", "purchasing-habits"]
+    },
+    {
+      "id": "q063",
+      "number": 63,
+      "day": 2,
+      "topic": "Machine Learning",
+      "subtopic": "Classification Metrics",
+      "difficulty": "medium",
+      "examFrequency": "high",
+      "text": "Which metric can you use to evaluate a classification model?",
+      "options": {
+        "A": "True positive rate",
+        "B": "Mean absolute error (MAE)",
+        "C": "Coefficient of determination (R2)",
+        "D": "Root mean squared error (RMSE)"
+      },
+      "answer": "A",
+      "explanation": "True positive rate is used for classification models. MAE, R2, and RMSE are metrics for regression models.",
+      "reference": "https://docs.microsoft.com/en-us/azure/machine-learning/how-to-understand-automated-ml#classification",
+      "tags": ["classification", "metrics", "true-positive-rate", "evaluation"]
+    },
+    {
+      "id": "q065",
+      "number": 65,
+      "day": 2,
+      "topic": "Machine Learning",
+      "subtopic": "Data Preparation",
+      "difficulty": "easy",
+      "examFrequency": "high",
+      "text": "You need to create a training dataset and validation dataset from an existing dataset. Which module in the Azure Machine Learning designer should you use?",
+      "options": {
+        "A": "Select Columns in Dataset",
+        "B": "Add Rows",
+        "C": "Split Data",
+        "D": "Join Data"
+      },
+      "answer": "C",
+      "explanation": "The Split Data module is used to divide a dataset into training and validation sets.",
+      "reference": "https://docs.microsoft.com/en-us/azure/machine-learning/how-to-configure-cross-validation-data-splits",
+      "tags": ["split-data", "training", "validation", "azure-ml-designer"]
+    },
+    {
+      "id": "q074",
+      "number": 74,
+      "day": 2,
+      "topic": "Machine Learning",
+      "subtopic": "Regression",
+      "difficulty": "easy",
+      "examFrequency": "high",
+      "text": "You need to predict the animal population of an area. Which Azure Machine Learning type should you use?",
+      "options": {
+        "A": "Regression",
+        "B": "Clustering",
+        "C": "Classification"
+      },
+      "answer": "A",
+      "explanation": "Regression is a supervised machine learning technique used to predict numeric values. Animal population is a numeric value.",
+      "reference": "https://docs.microsoft.com/en-us/learn/modules/create-regression-model-azure-machine-learning-designer/1-introduction",
+      "tags": ["regression", "numeric-prediction", "population-prediction"]
+    },
+    {
+      "id": "q081",
+      "number": 81,
+      "day": 1,
+      "topic": "AI Workloads",
+      "subtopic": "Chatbot",
+      "difficulty": "easy",
+      "examFrequency": "high",
+      "text": "You need to create a customer support solution to help customers access information. The solution must support email, phone, and live chat channels. Which type of AI solution should you use?",
+      "options": {
+        "A": "Machine learning",
+        "B": "Computer vision",
+        "C": "Chatbot",
+        "D": "Natural language processing (NLP)"
+      },
+      "answer": "C",
+      "explanation": "AI chatbots use natural language processing (NLP) to help users interact with web services or apps through text, graphics, or speech. They can be deployed across multiple channels.",
+      "reference": "https://powervirtualagents.microsoft.com/en-us/ai-chatbot/",
+      "tags": ["chatbot", "customer-support", "multi-channel", "nlp"]
+    },
+    {
+      "id": "q094",
+      "number": 94,
+      "day": 4,
+      "topic": "Computer Vision",
+      "subtopic": "Object Detection",
+      "difficulty": "easy",
+      "examFrequency": "high",
+      "text": "Your company wants to build a recycling machine for bottles. The recycling machine must automatically identify bottles of the correct shape and reject all other items. Which type of AI workload should the company use?",
+      "options": {
+        "A": "Anomaly detection",
+        "B": "Conversational AI",
+        "C": "Computer vision",
+        "D": "Natural language processing"
+      },
+      "answer": "C",
+      "explanation": "Computer Vision can determine whether an image contains specific objects. It's perfect for identifying bottles by shape.",
+      "reference": "https://docs.microsoft.com/en-us/azure/cognitive-services/computer-vision/overview",
+      "tags": ["computer-vision", "object-detection", "recycling", "shape-detection"]
+    },
+    {
+      "id": "q096",
+      "number": 96,
+      "day": 4,
+      "topic": "Computer Vision",
+      "subtopic": "Form Recognizer",
+      "difficulty": "medium",
+      "examFrequency": "high",
+      "text": "In which two scenarios can you use the Form Recognizer service? Each correct answer presents a complete solution.",
+      "options": {
+        "A": "Extract the invoice number from an invoice",
+        "B": "Translate a form from French to English",
+        "C": "Find image of product in a catalog",
+        "D": "Identify the retailer from a receipt"
+      },
+      "answer": "A,D",
+      "explanation": "Form Recognizer can extract key information from documents like invoices and receipts, including invoice numbers and retailer information.",
+      "reference": "https://azure.microsoft.com/en-gb/services/cognitive-services/form-recognizer/#features",
+      "tags": ["form-recognizer", "invoice", "receipt", "document-extraction"]
+    },
+    {
+      "id": "q099",
+      "number": 99,
+      "day": 4,
+      "topic": "Computer Vision",
+      "subtopic": "OCR",
+      "difficulty": "easy",
+      "examFrequency": "very-high",
+      "text": "You need to develop a mobile app for employees to scan and store their expenses while travelling. Which type of computer vision should you use?",
+      "options": {
+        "A": "Semantic segmentation",
+        "B": "Image classification",
+        "C": "Object detection",
+        "D": "Optical character recognition (OCR)"
+      },
+      "answer": "D",
+      "explanation": "OCR extracts printed or handwritten text from images. Perfect for scanning receipts and extracting expense information.",
+      "reference": "https://docs.microsoft.com/en-us/azure/cognitive-services/computer-vision/concept-recognizing-text",
+      "tags": ["ocr", "text-extraction", "receipts", "expenses", "mobile-app"]
+    },
+    {
+      "id": "q101",
+      "number": 101,
+      "day": 4,
+      "topic": "Computer Vision",
+      "subtopic": "OCR",
+      "difficulty": "easy",
+      "examFrequency": "high",
+      "text": "You are processing photos of runners in a race. You need to read the numbers on the runners' shirts to identify the runners in the photos. Which type of computer vision should you use?",
+      "options": {
+        "A": "Facial recognition",
+        "B": "Optical character recognition (OCR)",
+        "C": "Image classification",
+        "D": "Object detection"
+      },
+      "answer": "B",
+      "explanation": "Optical character recognition (OCR) allows you to extract printed or handwritten text from images, perfect for reading numbers on shirts.",
+      "reference": "https://docs.microsoft.com/en-us/azure/cognitive-services/computer-vision/overview-ocr",
+      "tags": ["ocr", "text-extraction", "number-recognition", "race"]
+    },
+    {
+      "id": "q106",
+      "number": 106,
+      "day": 4,
+      "topic": "Computer Vision",
+      "subtopic": "Object Detection",
+      "difficulty": "medium",
+      "examFrequency": "high",
+      "text": "You need to determine the location of cars in an image so that you can estimate the distance between the cars. Which type of computer vision should you use?",
+      "options": {
+        "A": "Optical character recognition (OCR)",
+        "B": "Object detection",
+        "C": "Image classification",
+        "D": "Face detection"
+      },
+      "answer": "B",
+      "explanation": "Object detection returns bounding box coordinates for each object found, allowing you to determine locations and calculate distances between objects.",
+      "reference": "https://docs.microsoft.com/en-us/azure/cognitive-services/computer-vision/concept-object-detection",
+      "tags": ["object-detection", "bounding-boxes", "location", "distance-estimation"]
+    },
+    {
+      "id": "q107",
+      "number": 107,
+      "day": 4,
+      "topic": "Computer Vision",
+      "subtopic": "Custom Vision",
+      "difficulty": "medium",
+      "examFrequency": "high",
+      "text": "Azure Custom Vision is a cognitive service that lets you build, deploy, and improve your own image classifiers. Which service allows you to specify custom labels to apply to images?",
+      "options": {
+        "A": "Custom Vision",
+        "B": "Computer Vision",
+        "C": "Form Recognizer",
+        "D": "Face"
+      },
+      "answer": "A",
+      "explanation": "Custom Vision allows you to specify your own labels and train models for your specific use case, unlike Computer Vision which uses pre-defined labels.",
+      "reference": "https://docs.microsoft.com/en-us/azure/cognitive-services/custom-vision-service/home",
+      "tags": ["custom-vision", "custom-labels", "image-classification", "training"]
+    },
+    {
+      "id": "q109",
+      "number": 109,
+      "day": 4,
+      "topic": "Computer Vision",
+      "subtopic": "Computer Vision Capabilities",
+      "difficulty": "medium",
+      "examFrequency": "high",
+      "text": "What are two tasks that can be performed by using the Computer Vision service?",
+      "options": {
+        "A": "Train a custom image classification model",
+        "B": "Detect faces in an image",
+        "C": "Recognize handwritten text",
+        "D": "Translate the text in an image between languages"
+      },
+      "answer": "B,C",
+      "explanation": "Computer Vision can detect faces and extract text (including handwritten text) using OCR. Custom model training is done with Custom Vision, not Computer Vision.",
+      "reference": "https://docs.microsoft.com/en-us/azure/cognitive-services/computer-vision/home",
+      "tags": ["computer-vision", "face-detection", "ocr", "capabilities"]
+    },
+    {
+      "id": "q110",
+      "number": 110,
+      "day": 2,
+      "topic": "Machine Learning",
+      "subtopic": "Classification",
+      "difficulty": "medium",
+      "examFrequency": "high",
+      "text": "What is a use case for classification?",
+      "options": {
+        "A": "Predicting how many cups of coffee a person will drink based on hours slept",
+        "B": "Analyzing image contents and grouping images that have similar colors",
+        "C": "Predicting whether someone uses a bicycle to travel to work based on distance from home",
+        "D": "Predicting how many minutes it will take someone to run a race"
+      },
+      "answer": "C",
+      "explanation": "Classification predicts categories (yes/no, true/false). Predicting whether someone bikes to work is a binary classification problem. Options A and D are regression (predicting numbers), option B is clustering.",
+      "tags": ["classification", "binary-classification", "use-case", "yes-no"]
+    },
+    {
+      "id": "q112",
+      "number": 112,
+      "day": 4,
+      "topic": "Computer Vision",
+      "subtopic": "Face Recognition",
+      "difficulty": "easy",
+      "examFrequency": "high",
+      "text": "You need to build an image tagging solution for social media that tags images of your friends automatically. Which Azure Cognitive Services service should you use?",
+      "options": {
+        "A": "Face",
+        "B": "Form Recognizer",
+        "C": "Text Analytics",
+        "D": "Computer Vision"
+      },
+      "answer": "A",
+      "explanation": "The Face service provides face identification capabilities that can identify specific people in images, perfect for automatically tagging friends.",
+      "reference": "https://docs.microsoft.com/en-us/azure/cognitive-services/face/overview",
+      "tags": ["face-recognition", "face-identification", "social-media", "tagging"]
+    },
+    {
+      "id": "q116",
+      "number": 116,
+      "day": 4,
+      "topic": "Computer Vision",
+      "subtopic": "Form Recognizer",
+      "difficulty": "easy",
+      "examFrequency": "very-high",
+      "text": "Which service should you use to extract text, key/value pairs, and table data automatically from scanned documents?",
+      "options": {
+        "A": "Custom Vision",
+        "B": "Face",
+        "C": "Form Recognizer",
+        "D": "Language"
+      },
+      "answer": "C",
+      "explanation": "Form Recognizer applies advanced machine learning to accurately extract text, key-value pairs, tables, and structures from documents.",
+      "reference": "https://azure.microsoft.com/en-us/services/form-recognizer/",
+      "tags": ["form-recognizer", "document-extraction", "key-value-pairs", "tables"]
+    },
+    {
+      "id": "q124",
+      "number": 124,
+      "day": 4,
+      "topic": "Computer Vision",
+      "subtopic": "Custom Vision Object Detection",
+      "difficulty": "medium",
+      "examFrequency": "high",
+      "text": "Your company manufactures widgets. You have 1,000 digital photos of the widgets. You need to identify the location of the widgets within the photos. What should you use?",
+      "options": {
+        "A": "Computer Vision Spatial Analysis",
+        "B": "Custom Vision object detection",
+        "C": "Computer Vision Image Analysis",
+        "D": "Custom Vision classification"
+      },
+      "answer": "B",
+      "explanation": "Custom Vision object detection allows you to train a model to detect and locate your specific objects (widgets) in images, returning bounding box coordinates.",
+      "reference": "https://learn.microsoft.com/en-us/azure/cognitive-services/computer-vision/concept-object-detection",
+      "tags": ["custom-vision", "object-detection", "bounding-boxes", "manufacturing"]
+    },
+    {
+      "id": "q125",
+      "number": 125,
+      "day": 5,
+      "topic": "NLP",
+      "subtopic": "NLP Use Cases",
+      "difficulty": "easy",
+      "examFrequency": "high",
+      "text": "Natural language processing can be used to classify email messages as work-related or personal. Is this statement correct?",
+      "options": {
+        "A": "Yes",
+        "B": "No"
+      },
+      "answer": "A",
+      "explanation": "NLP can be used for document classification, including classifying emails as work-related or personal, spam detection, and topic categorization.",
+      "reference": "https://docs.microsoft.com/en-us/azure/architecture/data-guide/technology-choices/natural-language-processing",
+      "tags": ["nlp", "classification", "email-classification", "document-categorization"]
+    },
+    {
+      "id": "q126",
+      "number": 126,
+      "day": 5,
+      "topic": "NLP",
+      "subtopic": "Key Phrase Extraction",
+      "difficulty": "medium",
+      "examFrequency": "very-high",
+      "text": "You are developing a solution that uses the Text Analytics service. You need to identify the main talking points in a collection of documents. Which type of natural language processing should you use?",
+      "options": {
+        "A": "Entity recognition",
+        "B": "Key phrase extraction",
+        "C": "Sentiment analysis",
+        "D": "Language detection"
+      },
+      "answer": "B",
+      "explanation": "Key phrase extraction identifies important concepts and main topics in text, perfect for identifying talking points in documents.",
+      "reference": "https://docs.microsoft.com/en-us/azure/architecture/data-guide/technology-choices/natural-language-processing",
+      "tags": ["key-phrase-extraction", "text-analytics", "main-topics", "talking-points"]
+    },
+    {
+      "id": "q127",
+      "number": 127,
+      "day": 5,
+      "topic": "NLP",
+      "subtopic": "Speech Recognition",
+      "difficulty": "medium",
+      "examFrequency": "high",
+      "text": "In which two scenarios can you use speech recognition?",
+      "options": {
+        "A": "An in-car system that reads text messages aloud",
+        "B": "Providing closed captions for recorded or live videos",
+        "C": "Creating an automated public address system for a train station",
+        "D": "Creating a transcript of a telephone call or meeting"
+      },
+      "answer": "B,D",
+      "explanation": "Speech recognition (speech-to-text) converts spoken words to text, used for creating captions and transcripts. Reading text aloud is text-to-speech (synthesis), not recognition.",
+      "reference": "https://azure.microsoft.com/en-gb/services/cognitive-services/speech-to-text/#features",
+      "tags": ["speech-recognition", "speech-to-text", "transcription", "captions"]
+    },
+    {
+      "id": "q129",
+      "number": 129,
+      "day": 5,
+      "topic": "NLP",
+      "subtopic": "Speech Synthesis",
+      "difficulty": "easy",
+      "examFrequency": "high",
+      "text": "You need to build an app that will read recipe instructions aloud to support users who have reduced vision. Which service should you use?",
+      "options": {
+        "A": "Text Analytics",
+        "B": "Translator",
+        "C": "Speech",
+        "D": "Language Understanding (LUIS)"
+      },
+      "answer": "C",
+      "explanation": "The Speech service includes text-to-speech capabilities that can read text aloud, perfect for accessibility scenarios.",
+      "reference": "https://azure.microsoft.com/en-us/services/cognitive-services/text-to-speech/#features",
+      "tags": ["speech-synthesis", "text-to-speech", "accessibility", "reading-aloud"]
+    },
+    {
+      "id": "q131",
+      "number": 131,
+      "day": 5,
+      "topic": "NLP",
+      "subtopic": "Sentiment Analysis",
+      "difficulty": "medium",
+      "examFrequency": "very-high",
+      "text": "Your website has a chatbot to assist customers. You need to detect when a customer is upset based on what the customer types in the chatbot. Which type of AI workload should you use?",
+      "options": {
+        "A": "Anomaly detection",
+        "B": "Computer vision",
+        "C": "Regression",
+        "D": "Natural language processing"
+      },
+      "answer": "D",
+      "explanation": "Natural language processing with sentiment analysis can determine if text is positive, negative, or neutral, allowing you to detect when customers are upset.",
+      "reference": "https://docs.microsoft.com/en-us/azure/architecture/data-guide/technology-choices/natural-language-processing",
+      "tags": ["nlp", "sentiment-analysis", "chatbot", "customer-service"]
+    },
+    {
+      "id": "q132",
+      "number": 132,
+      "day": 5,
+      "topic": "NLP",
+      "subtopic": "Chatbot Services",
+      "difficulty": "medium",
+      "examFrequency": "high",
+      "text": "You plan to develop a bot that will enable users to query a knowledge base by using natural language processing. Which two services should you include in the solution?",
+      "options": {
+        "A": "QnA Maker",
+        "B": "Azure Bot Service",
+        "C": "Form Recognizer",
+        "D": "Anomaly Detector"
+      },
+      "answer": "A,B",
+      "explanation": "QnA Maker creates the knowledge base and handles natural language queries, while Azure Bot Service provides the bot framework and channels for user interaction.",
+      "reference": "https://docs.microsoft.com/en-us/azure/bot-service/bot-service-overview-introduction",
+      "tags": ["qna-maker", "azure-bot-service", "knowledge-base", "chatbot"]
+    },
+    {
+      "id": "q140",
+      "number": 140,
+      "day": 5,
+      "topic": "NLP",
+      "subtopic": "Language Understanding",
+      "difficulty": "medium",
+      "examFrequency": "high",
+      "text": "Which AI service can you use to interpret the meaning of a user input such as 'Call me back later'?",
+      "options": {
+        "A": "Translator",
+        "B": "Text Analytics",
+        "C": "Speech",
+        "D": "Language Understanding (LUIS)"
+      },
+      "answer": "D",
+      "explanation": "Language Understanding (LUIS) applies custom machine-learning to conversational natural language text to predict overall meaning and extract relevant information (intents and entities).",
+      "reference": "https://docs.microsoft.com/en-us/azure/cognitive-services/luis/what-is-luis",
+      "tags": ["luis", "language-understanding", "intent-detection", "conversational-ai"]
+    },
+    {
+      "id": "q142",
+      "number": 142,
+      "day": 5,
+      "topic": "NLP",
+      "subtopic": "Translation",
+      "difficulty": "easy",
+      "examFrequency": "high",
+      "text": "You need to make the written press releases of your company available in a range of languages. Which service should you use?",
+      "options": {
+        "A": "Translator",
+        "B": "Text Analytics",
+        "C": "Speech",
+        "D": "Language Understanding (LUIS)"
+      },
+      "answer": "A",
+      "explanation": "Translator is a cloud-based machine translation service that can translate text between multiple languages in real-time.",
+      "reference": "https://docs.microsoft.com/en-us/azure/cognitive-services/translator/",
+      "tags": ["translator", "translation", "multi-language", "localization"]
+    },
+    {
+      "id": "q146",
+      "number": 146,
+      "day": 5,
+      "topic": "NLP",
+      "subtopic": "Sentiment Analysis",
+      "difficulty": "easy",
+      "examFrequency": "very-high",
+      "text": "You are developing a natural language processing solution in Azure. The solution will analyze customer reviews and determine how positive or negative each review is. This is an example of which type of natural language processing workload?",
+      "options": {
+        "A": "Language detection",
+        "B": "Sentiment analysis",
+        "C": "Key phrase extraction",
+        "D": "Entity recognition"
+      },
+      "answer": "B",
+      "explanation": "Sentiment Analysis is the process of determining whether a piece of writing is positive, negative, or neutral. Perfect for analyzing customer reviews.",
+      "reference": "https://docs.microsoft.com/en-us/azure/architecture/data-guide/technology-choices/natural-language-processing",
+      "tags": ["sentiment-analysis", "customer-reviews", "positive-negative", "nlp"]
+    }
+  ],
+  "index": {
+    "byDay": {
+      "1": ["q001", "q008", "q018", "q081"],
+      "2": ["q002", "q003", "q036", "q037", "q052", "q061", "q063", "q065", "q074", "q110"],
+      "3": ["q004", "q027"],
+      "4": ["q017", "q042", "q051", "q055", "q094", "q096", "q099", "q101", "q106", "q107", "q109", "q112", "q116", "q124"],
+      "5": ["q125", "q126", "q127", "q129", "q131", "q132", "q140", "q142", "q146"],
+      "6": ["q031"],
+      "7": ["q032"]
+    },
+    "byTopic": {
+      "AI Workloads": ["q001", "q081"],
+      "Responsible AI": ["q008", "q018", "q032"],
+      "Machine Learning": ["q002", "q003", "q004", "q027", "q031", "q036", "q037", "q052", "q061", "q063", "q065", "q074", "q110"],
+      "Computer Vision": ["q017", "q042", "q051", "q055", "q094", "q096", "q099", "q101", "q106", "q107", "q109", "q112", "q116", "q124"],
+      "NLP": ["q125", "q126", "q127", "q129", "q131", "q132", "q140", "q142", "q146"]
+    },
+    "byDifficulty": {
+      "easy": ["q001", "q008", "q027", "q032", "q036", "q042", "q055", "q061", "q065", "q074", "q081", "q094", "q099", "q101", "q112", "q116", "q125", "q129", "q142", "q146"],
+      "medium": ["q002", "q004", "q017", "q018", "q031", "q037", "q051", "q052", "q063", "q096", "q106", "q107", "q109", "q110", "q124", "q126", "q127", "q131", "q132", "q140"],
+      "hard": ["q003"]
+    },
+    "byExamFrequency": {
+      "very-high": ["q002", "q003", "q004", "q008", "q018", "q032", "q036", "q037", "q042", "q061", "q099", "q116", "q126", "q131", "q146"],
+      "high": ["q001", "q017", "q027", "q031", "q051", "q052", "q055", "q063", "q065", "q074", "q081", "q094", "q096", "q101", "q106", "q107", "q109", "q112", "q124", "q125", "q127", "q129", "q132", "q140", "q142"]
+    },
+    "bySubtopic": {
+      "Business Benefits": ["q001"],
+      "Inclusiveness": ["q008"],
+      "Transparency": ["q018"],
+      "Fairness": ["q032"],
+      "Data Splitting": ["q002", "q052", "q065"],
+      "Confusion Matrix": ["q003"],
+      "Model Explainability": ["q004"],
+      "Evaluation Metrics": ["q027"],
+      "Anomaly Detection": ["q031"],
+      "Regression": ["q036", "q074"],
+      "Features vs Labels": ["q037"],
+      "Clustering": ["q061"],
+      "Classification Metrics": ["q063"],
+      "Face Detection": ["q017"],
+      "Form Recognizer": ["q042", "q096", "q116"],
+      "Image Classification": ["q051"],
+      "Custom Vision": ["q055", "q107", "q124"],
+      "Object Detection": ["q094", "q106"],
+      "OCR": ["q099", "q101"],
+      "Face Recognition": ["q112"],
+      "NLP Use Cases": ["q125"],
+      "Key Phrase Extraction": ["q126"],
+      "Speech Recognition": ["q127"],
+      "Speech Synthesis": ["q129"],
+      "Sentiment Analysis": ["q131", "q146"],
+      "Chatbot Services": ["q132", "q081"],
+      "Language Understanding": ["q140"],
+      "Translation": ["q142"]
+    }
+  },
+  "statistics": {
+    "questionsByDay": {
+      "1": 4,
+      "2": 10,
+      "3": 2,
+      "4": 14,
+      "5": 9,
+      "6": 1,
+      "7": 1
+    },
+    "questionsByTopic": {
+      "AI Workloads": 2,
+      "Responsible AI": 3,
+      "Machine Learning": 13,
+      "Computer Vision": 14,
+      "NLP": 9
+    },
+    "questionsByDifficulty": {
+      "easy": 20,
+      "medium": 20,
+      "hard": 1
+    },
+    "questionsByFrequency": {
+      "very-high": 15,
+      "high": 25
+    }
+  }
+}
